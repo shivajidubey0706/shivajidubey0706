@@ -19,3 +19,7 @@
 [![](https://komarev.com/ghpvc/?username=shivajidubey0706&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+## Developer Portfolio
+
+A portfolio site is included in the [`portfolio/`](portfolio/) folder. It highlights repository-backed work in adverse-weather computer vision ([DAWN-CV](https://github.com/shivajidubey0706/DAWN-CV)), full-stack movie discovery and demo booking ([QuickShow](https://github.com/shivajidubey0706/QuickShow)), and BTC/ETH sentiment research ([Sentiment Pulse](https://github.com/shivajidubey0706/sentiment-pulse)). The research and demo limitations are documented alongside each project.
