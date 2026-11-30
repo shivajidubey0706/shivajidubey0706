@@ -20,6 +20,8 @@
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
-## Developer Portfolio
+## Featured Projects
 
-A portfolio site is included in the [`portfolio/`](portfolio/) folder. It highlights repository-backed work in adverse-weather computer vision ([DAWN-CV](https://github.com/shivajidubey0706/DAWN-CV)), full-stack movie discovery and demo booking ([QuickShow](https://github.com/shivajidubey0706/QuickShow)), and BTC/ETH sentiment research ([Sentiment Pulse](https://github.com/shivajidubey0706/sentiment-pulse)). The research and demo limitations are documented alongside each project.
+- [DAWN-CV](https://github.com/shivajidubey0706/DAWN-CV) — adverse-weather computer-vision research prototype; SG-ERUP is still a hypothesis and its reduced evaluation is incomplete.
+- [QuickShow](https://github.com/shivajidubey0706/QuickShow) — React + Node/Express + Supabase movie discovery and booking app; cinema inventory is demo-only and Razorpay is in test mode.
+- [Sentiment Pulse](https://github.com/shivajidubey0706/sentiment-pulse) — PBL-1 working model for BTC/ETH sentiment and short-horizon return analysis; checked-in sample outputs are synthetic.
